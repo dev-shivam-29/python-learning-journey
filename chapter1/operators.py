@@ -14,7 +14,9 @@ d = 5>4
 print(d)
 # e = 5<4
 # print(e)
-e = 5<=4
-print(e)
-f = 5!=4
-print(f)
+# e = 5<=4
+# print(e)
+# f = 5!=4
+# print(f)
+
+print(not(True))
